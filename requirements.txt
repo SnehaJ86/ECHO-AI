@@ -1,0 +1,15 @@
+streamlit
+pandas
+plotly
+python-dotenv
+groq
+langchain
+langgraph
+tavily-python
+sentence-transformers
+transformers
+torch
+pypdf
+requests
+beautifulsoup4
+scikit-learn

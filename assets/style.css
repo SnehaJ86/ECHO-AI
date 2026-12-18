@@ -1,0 +1,88 @@
+/* MAIN BACKGROUND */
+
+.stApp {
+    background-color: #0b1120;
+    color: #e5e7eb;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background-color: #111827;
+    border-right: 1px solid #263247;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    color: #f8fafc !important;
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #172338, #111827);
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #263a55;
+}
+
+/* BUTTONS */
+
+.stButton > button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* INPUT BOXES */
+
+.stTextArea textarea,
+.stTextInput input {
+    background-color: #172338;
+    color: white;
+    border-radius: 10px;
+}
+
+/* EXPANDERS */
+
+[data-testid="stExpander"] {
+    background-color: #111c2e;
+    border: 1px solid #263a55;
+    border-radius: 10px;
+}
+
+/* DIVIDERS */
+
+hr {
+    border-color: #263247;
+}
+
+/* CUSTOM TITLE */
+
+.echo-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #60a5fa;
+    margin-bottom: 0;
+}
+
+.echo-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.section-label {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
